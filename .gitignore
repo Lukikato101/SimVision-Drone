@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+.idea/
+.vscode/
+
+captures/
+hand_gesture_captures/
+body_follower_captures/
+
+*.log
+.env
+.env.*
+
